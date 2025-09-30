@@ -1,0 +1,25 @@
+log_sources:
+  mode: "auto"  # "auto" para buscar todos los logs, "manual" para lista específica
+  paths: []     # Vacío cuando mode=auto, se llenará automáticamente
+  # Si mode=manual, especifica aquí los paths manualmente:
+  # paths:
+  #   - "/var/log/auth.log"
+  #   - "/var/log/syslog"
+
+model:
+  name: "mistral:latest"
+  timeout: 120
+
+anomaly_detection:
+  batch_size: 10        # Número de líneas a analizar por lote
+  cooldown_seconds: 15  # Espera entre análisis para evitar saturación
+
+output:
+  alerts_dir: "./alerts"
+  mongodb:
+    host: "localhost"
+    port: 27017
+    database: "soc_logs"
+    collection: "log_anomalies"
+    username: ""  # Opcional, dejar vacío si no se usa autenticación
+    password: ""  # Opcional, dejar vacío si no se usa autenticación

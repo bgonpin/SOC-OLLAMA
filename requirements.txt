@@ -1,0 +1,25 @@
+# SOC OLLAMA - Python Dependencies
+# Archivo de dependencias para el sistema de análisis de logs SOC OLLAMA
+
+# Core dependencies for AI and data processing
+requests>=2.28.0          # Para comunicación HTTP con Ollama API
+PyYAML>=6.0               # Para manejo de archivos de configuración YAML
+pymongo>=4.3.0            # Para integración con MongoDB
+
+# GUI dependencies (opcionales, solo para interfaz gráfica)
+PySide6>=6.4.0            # Framework para interfaz gráfica moderna
+
+# Development and testing dependencies (opcionales)
+pytest>=7.0.0             # Framework de pruebas (para desarrollo)
+pytest-cov>=4.0.0         # Cobertura de pruebas (para desarrollo)
+black>=23.0.0             # Formateador de código (para desarrollo)
+flake8>=6.0.0             # Linter de código (para desarrollo)
+
+# Optional dependencies for enhanced functionality
+matplotlib>=3.7.0         # Para gráficos y visualizaciones (opcional)
+pandas>=1.5.0             # Para análisis de datos avanzado (opcional)
+numpy>=1.24.0             # Para operaciones numéricas (opcional)
+
+# Version information
+# Python 3.8+ required
+# Compatible con Linux, macOS y Windows
